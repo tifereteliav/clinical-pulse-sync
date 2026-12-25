@@ -7,8 +7,23 @@ import { ROUNDS as EDU_ROUNDS } from './quizzes/edu';
 import { ROUNDS as ADI_ROUNDS } from './quizzes/adinegev2026';
 import { ROUNDS as DEV_ROUNDS } from './quizzes/development2026';
 import { ROUNDS as SHAMIR_ROUNDS } from './quizzes/shamir2026';
+import { ROUNDS as TAU_ROUNDS } from './quizzes/tau2026';
 
 export const QUIZZES = [
+  {
+    id: 'tau-2026',
+    name: 'חידון סיום קורס: בינה מלאכותית הלכה למעשה · אוניברסיטת תל אביב',
+    title: 'חידון סיום קורס: בינה מלאכותית הלכה למעשה',
+    subtitle: 'בינה מלאכותית באחיות · אוניברסיטת תל אביב · מחזור שני',
+    teams: false,
+    unit: 'משתתפים',
+    joinLabel: 'שם פרטי ושם משפחה',
+    joinPlaceholder: 'למשל: נועה כהן',
+    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילים.',
+    maxName: 24,
+    openPlaceholder: '',
+    rounds: TAU_ROUNDS
+  },
   {
     id: 'shamir-2026',
     name: 'חידון AI לאחים ואחיות · סדנה אסף הרופא (שמיר)',

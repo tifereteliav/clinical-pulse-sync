@@ -323,7 +323,7 @@ export default function QuizHost() {
     const r = question.round;
     const count = ROUNDS[r].questions.length;
     return (
-      <HostFrame quiz={quiz} footer={footer} label={`סבב ${r + 1} מתוך ${ROUNDS.length}`} bg={ROUND_IMAGES[r]} bgClass="qh-bg-left">
+      <HostFrame quiz={quiz} footer={footer} label={`סבב ${r + 1} מתוך ${ROUNDS.length}`} bg={ROUND_IMAGES[r % ROUND_IMAGES.length]} bgClass="qh-bg-left">
         <div className="qh-intro">
           <div className="qh-intro-num">סבב {r + 1}</div>
           <h1 className="qh-intro-title">{ROUNDS[r].title.split('·').pop().trim()}</h1>
