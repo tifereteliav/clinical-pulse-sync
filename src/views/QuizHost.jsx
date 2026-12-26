@@ -332,7 +332,7 @@ export default function QuizHost() {
             <div className="qh-intro-rejoin">
               <QRCodeSVG value={joinUrl()} size={190} bgColor="#ffffff" fgColor="#1F2654" level="M" />
               <div>
-                <b>{quiz.teams ? 'עוד לא הצטרפתם/ן?' : 'חזרתם/ן מההפסקה?'}</b>
+                <b>{quiz.teams ? 'עוד לא הצטרפתם/ן?' : 'התנתקתם?'}</b>
                 <span>{quiz.teams ? 'סורקים ומצטרפים עכשיו – אפשר גם באמצע' : 'סורקים שוב ומקלידים את אותו שם – הניקוד נשמר'}</span>
                 {quiz.teams && <span>הטלפון התנתק? אותו שם צוות – הניקוד נשמר</span>}
                 <span className="qh-intro-url">{joinLabel()}</span>
@@ -472,7 +472,7 @@ export default function QuizHost() {
             <QRCodeSVG value={joinUrl()} size={quiz.teams ? 190 : 150} bgColor="#ffffff" fgColor="#1F2654" level="M" />
             {quiz.teams
               ? <div><b>עוד לא הצטרפתם/ן?</b><br />סורקים ומצטרפים לסבב הבא<br /><b>{joinLabel()}</b></div>
-              : <div>חוזרות מההפסקה?<br />סורקות שוב – הניקוד נשמר</div>}
+              : <div>התנתקתם?<br />סורקים שוב – הניקוד נשמר</div>}
           </aside></div>
         </div>
       </HostFrame>

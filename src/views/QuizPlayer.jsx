@@ -208,7 +208,7 @@ export default function QuizPlayer() {
           <div className="qp-emoji">👋</div>
           <h1>{T ? 'כבר יש צוות בשם הזה' : 'השם הזה כבר במשחק'}</h1>
           <p>{T ? 'הצוות' : 'יש משתתף/ת בשם'} <b>{existing.name}</b> {T ? 'כבר במשחק עם' : 'עם'} <b>{existing.score || 0}</b> נקודות.</p>
-          <p className="qp-hint">{T ? 'זה הצוות שלכם/ן והטלפון התנתק? ממשיכים עם הניקוד. צוות חדש? בוחרים שם אחר.' : 'חזרת מהפסקה והניקוד הזה שלך? ממשיכים. נכנסת עכשיו לראשונה? בוחרים שם אחר.'}</p>
+          <p className="qp-hint">{T ? 'זה הצוות שלכם/ן והטלפון התנתק? ממשיכים עם הניקוד. צוות חדש? בוחרים שם אחר.' : 'התנתקת והניקוד הזה שלך? ממשיכים. נכנסת עכשיו לראשונה? בוחרים שם אחר.'}</p>
           <button className="qp-cta" onClick={() => enterAs({ id: existing.id, name: existing.name })}>{T ? 'זה הצוות שלנו – ממשיכים ▶' : 'זה אני – ממשיכים עם הניקוד ▶'}</button>
           <button className="qp-ghost" onClick={() => { setExisting(null); setNameInput(existing.name + ' '); }}>{T ? 'אנחנו צוות חדש – נבחר שם אחר' : 'אני חדש/ה – אכתוב שם אחר'}</button>
         </div>
