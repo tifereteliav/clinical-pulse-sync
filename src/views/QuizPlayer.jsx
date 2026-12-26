@@ -407,13 +407,13 @@ export default function QuizPlayer() {
     const rank = state.ranks?.[player.id];
     return (
       <PlayerShell player={player} me={me} tone="lobby" bg="/quiz/break.jpg">
-        <div className="qp-center qp-top-content">
+        <div className="qp-center qp-top-content qp-board">
           <div className="qp-emoji">📊</div>
           <h1>{rank ? `מקום ${rank}` : 'טבלת המובילות'}</h1>
           <p className="qp-big">{me?.score ?? 0} נקודות</p>
           {rank && rank <= 3 && <p className="qp-streak">{T ? 'הצוות על הפודיום כרגע! 🏆' : 'את/ה על הפודיום כרגע! 🏆'}</p>}
           <p>{T ? 'תשובות נכונות' : 'התשובות הנכונות שלך'}: {me?.correctCount ?? 0}</p>
-          <p className="qp-hint">{T ? 'עיניים למסך – הסבב הבא מתחיל עוד רגע.' : 'הפסקה? אפשר לצאת – כשחוזרים לכתובת, ממשיכים מאותו מקום.'}</p>
+          {T && <p className="qp-hint">עיניים למסך – הסבב הבא מתחיל עוד רגע.</p>}
         </div>
       </PlayerShell>
     );

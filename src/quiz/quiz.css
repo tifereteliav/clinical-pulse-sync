@@ -407,3 +407,52 @@
   .qp-opt-text { font-size: clamp(20px, min(6vmin, 3.7vh), 60px); line-height: 1.15; }
   .qp-shape { font-size: 20px; }
 }
+
+/* ---------- מסכי הצטרפות, המתנה ותוצאה בטלפון: כיתוב גדול (יחסי למסך, כמו מסך השאלה) ---------- */
+.qp-logo { height: clamp(38px, 10vmin, 90px); }
+.qp-question .qp-logo { height: clamp(28px, 8vmin, 72px); }
+.qp-me { font-size: clamp(16px, 4.2vmin, 40px); }
+.qp-center { gap: clamp(10px, 2.8vmin, 26px); }
+.qp-center h1 { font-size: clamp(32px, 8.8vmin, 84px); line-height: 1.2; }
+.qp-center p { font-size: clamp(19px, 5.2vmin, 50px); line-height: 1.4; }
+.qp-emoji { font-size: clamp(64px, 18vmin, 170px); }
+.qp-big { font-size: clamp(28px, 7.8vmin, 74px) !important; }
+.qp-points { font-size: clamp(56px, 15vmin, 140px) !important; }
+.qp-streak, .qp-rank { font-size: clamp(20px, 5.6vmin, 54px) !important; }
+.qp-hint { font-size: clamp(17px, 4.5vmin, 43px) !important; opacity: 0.9; }
+.qp-warn { font-size: clamp(17px, 4.6vmin, 44px) !important; }
+.qp-join label { font-size: clamp(22px, 6.2vmin, 60px); }
+.qp-join input, .qp-join .qp-cta, .qp-join .qp-ghost { max-width: max(360px, 88vmin); }
+.qp-join input, .qp-cta { font-size: clamp(22px, 6.4vmin, 60px); padding: clamp(14px, 4vmin, 38px); }
+.qp-ghost { font-size: clamp(18px, 5vmin, 48px); padding: clamp(12px, 3.4vmin, 32px); }
+@media (max-height: 680px) {
+  .qp-question .qp-logo { height: 28px; }
+  .qp-join { gap: 8px; }
+  .qp-join h1 { font-size: clamp(26px, min(7.6vmin, 5vh), 84px); }
+}
+/* התמונה יורדת מעט כדי שהכיתוב הגדול לא יסתיר את הפנים; כפתור לא פעיל נשאר אטום וקריא */
+.qp-has-bg { background-color: var(--navy-2); background-repeat: no-repeat; background-position: center top 17vh; }
+.qp-has-bg .qp-main { padding-top: 0; }
+.qp-has-bg .qp-top-content { padding-top: 0; }
+.qp-join h1 { font-size: clamp(26px, min(7.6vmin, 5vh), 84px); }
+.qp-join input, .qp-join .qp-cta { padding: clamp(11px, 2.8vmin, 28px); }
+.qp-join .qp-cta:disabled { opacity: 1; background: #C9B27A; box-shadow: 0 6px 0 #8F7A45; }
+/* הערות אחרי מענה (נכון / לא הפעם / לא הספקת / נקלטה): עוד יותר גדול */
+.qp-right .qp-center h1, .qp-wrong .qp-center h1, .qp-miss .qp-center h1, .qp-waiting .qp-center h1 { font-size: clamp(38px, 11.5vmin, 110px); }
+.qp-right .qp-center p, .qp-wrong .qp-center p, .qp-miss .qp-center p, .qp-waiting .qp-center p { font-size: clamp(22px, 6.6vmin, 64px); line-height: 1.35; }
+.qp-right .qp-hint { font-size: clamp(18px, 5vmin, 48px) !important; }
+/* שאלה פתוחה */
+.qp-open textarea { font-size: clamp(21px, 5.6vmin, 54px); }
+.qp-counter { font-size: clamp(14px, 3.6vmin, 34px); }
+/* טבלת מקומות בין סבבים */
+.qp-board h1 { font-size: clamp(40px, 13vmin, 125px); margin: 0; }
+.qp-board p { font-size: clamp(22px, 6.8vmin, 66px); }
+.qp-board .qp-big { font-size: clamp(32px, 9.5vmin, 92px) !important; }
+.qp-board .qp-streak { font-size: clamp(22px, 6.4vmin, 62px) !important; }
+.qp-board .qp-emoji { font-size: clamp(48px, 13vmin, 125px); }
+@media (max-height: 680px) {
+  .qp-open { gap: 8px; }
+  .qp-open textarea { padding: 8px; font-size: 20px; }
+}
+/* "סבב מתחיל" */
+.qp-waiting .qp-big { font-size: clamp(32px, 9.5vmin, 92px) !important; line-height: 1.25 !important; }
