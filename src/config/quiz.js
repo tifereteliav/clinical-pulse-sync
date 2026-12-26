@@ -19,7 +19,6 @@ export const QUIZZES = [
     unit: 'משתתפים',
     joinLabel: 'שם פרטי ושם משפחה',
     joinPlaceholder: '',
-    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילים.',
     maxName: 24,
     openPlaceholder: '',
     rounds: TAU_ROUNDS
@@ -33,7 +32,6 @@ export const QUIZZES = [
     unit: 'משתתפים',
     joinLabel: 'שם פרטי ושם משפחה',
     joinPlaceholder: '',
-    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילים.',
     maxName: 24,
     openPlaceholder: 'למשל: דף הדרכה למטופל חדש',
     rounds: SHAMIR_ROUNDS
@@ -47,7 +45,6 @@ export const QUIZZES = [
     unit: 'משתתפים',
     joinLabel: 'שם פרטי ושם משפחה',
     joinPlaceholder: '',
-    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילים.',
     maxName: 24,
     openPlaceholder: 'למשל: מחשבון מינונים למחלקה',
     rounds: DEV_ROUNDS
@@ -61,7 +58,6 @@ export const QUIZZES = [
     unit: 'משתתפים',
     joinLabel: 'שם פרטי ושם משפחה',
     joinPlaceholder: '',
-    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילים.',
     maxName: 24,
     openPlaceholder: 'למשל: אתר הדרכה למטופלים חדשים',
     rounds: ADI_ROUNDS
@@ -89,7 +85,6 @@ export const QUIZZES = [
     unit: 'משתתפות',
     joinLabel: 'שם פרטי ושם משפחה',
     joinPlaceholder: '',
-    joinHint: 'בלי הרשמה. השם יופיע על המסך בטבלת המובילות.',
     maxName: 24,
     openPlaceholder: 'למשל: לנסח מכתב להורים בשלוש שפות',
     rounds: EDU_ROUNDS

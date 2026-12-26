@@ -236,7 +236,7 @@ export default function QuizPlayer() {
             {joining ? (T ? 'מצטרפים…' : 'מצטרפים…') : 'בואו נשחק! 🚀'}
           </button>
           {error && <p className="qp-warn">{error}</p>}
-          <p className="qp-hint">{quiz.joinHint}</p>
+          {quiz.joinHint && <p className="qp-hint">{quiz.joinHint}</p>}
         </form>
       </PlayerShell>
     );
