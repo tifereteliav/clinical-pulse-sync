@@ -20,12 +20,8 @@
 .bd-q p { margin: 8px 0 0; font-size: 17px; line-height: 1.5; }
 
 .bd-form { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
-.bd-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: rgba(255,255,255,0.12); padding: 6px; border-radius: 16px; }
-.bd-seg button {
-  font: inherit; font-size: 17px; font-weight: 700; padding: 12px 8px; border: 0; border-radius: 12px;
-  cursor: pointer; color: #fff; background: transparent;
-}
-.bd-seg button[aria-pressed="true"] { background: #fff; color: var(--navy); }
+.bd-label { display: flex; flex-direction: column; gap: 6px; font-size: 17px; font-weight: 700; }
+.bd-label small { font-size: 14px; font-weight: 400; color: var(--lav); }
 .bd-form input, .bd-form textarea {
   font: inherit; font-size: 18px; padding: 14px; border-radius: 16px; border: 3px solid var(--lav);
   outline: none; color: var(--navy); background: #fff; box-sizing: border-box; width: 100%;

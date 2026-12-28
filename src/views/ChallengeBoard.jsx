@@ -61,7 +61,6 @@ function Note({ post, onClick, title, children }) {
 export function BoardPlayer() {
   const { posts, offline } = usePosts();
   const me = useMemo(deviceId, []);
-  const [mode, setMode] = useState(() => (load('boardMode', 'anon') === 'named' ? 'named' : 'anon'));
   const [name, setName] = useState(() => load('boardName', ''));
   const [text, setText] = useState('');
   const [sending, setSending] = useState(false);
@@ -70,10 +69,8 @@ export function BoardPlayer() {
 
   useEffect(() => { document.title = BOARD.title; }, []);
 
-  const named = mode === 'named';
-  const canSend = Boolean(text.trim()) && (!named || Boolean(name.trim())) && !sending;
+  const canSend = Boolean(text.trim()) && !sending;
 
-  const chooseMode = (m) => { setMode(m); save('boardMode', m); };
   const changeName = (v) => { setName(v); save('boardName', v); };
 
   const submit = async (e) => {
@@ -84,7 +81,7 @@ export function BoardPlayer() {
     try {
       await addDoc(postsCol(), {
         text: text.trim().slice(0, MAX_TEXT),
-        name: named ? name.trim().slice(0, MAX_NAME) : '',
+        name: name.trim().slice(0, MAX_NAME),
         author: me,
         clientAt: Date.now(),
         at: serverTimestamp(),
@@ -122,21 +119,16 @@ export function BoardPlayer() {
         </div>
 
         <form className="bd-form" onSubmit={submit}>
-          <div className="bd-seg" role="group" aria-label="איך לחתום על הפתק">
-            <button type="button" aria-pressed={!named} onClick={() => chooseMode('anon')}>🙈 אנונימי</button>
-            <button type="button" aria-pressed={named} onClick={() => chooseMode('named')}>🙋 עם השם שלי</button>
-          </div>
-          {named && (
+          <label className="bd-label">
+            <span>שם <small>(לא חובה)</small></span>
             <input
               type="text"
               value={name}
               maxLength={MAX_NAME}
               onChange={(e) => changeName(e.target.value)}
-              placeholder="השם שלך"
-              aria-label="השם שלך"
               autoComplete="name"
             />
-          )}
+          </label>
           <textarea
             rows={4}
             value={text}
