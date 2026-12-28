@@ -7,6 +7,7 @@ import LivePresentationView from './views/LivePresentationView';
 import ProtectedWrapper from './components/ProtectedWrapper';
 import QuizPlayer from './views/QuizPlayer';
 import QuizHost from './views/QuizHost';
+import { BoardPlayer, BoardScreen } from './views/ChallengeBoard';
 
 // מסגרת הסקר הישן (עם תפריט עליון)
 function PollLayout() {
@@ -31,6 +32,17 @@ export default function App() {
           element={
             <ProtectedWrapper title="כניסת מנחה לחידון">
               <QuizHost />
+            </ProtectedWrapper>
+          }
+        />
+
+        {/* לוח אתגרים חי – דף לסטודנטים ומסך להקרנה */}
+        <Route path="/board" element={<BoardPlayer />} />
+        <Route
+          path="/board/screen"
+          element={
+            <ProtectedWrapper title="כניסת מנחה ללוח">
+              <BoardScreen />
             </ProtectedWrapper>
           }
         />
